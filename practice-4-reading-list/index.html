@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Список для чтения</h1>
+
+    <div id="warning" class="warning" hidden></div>
+
+    <form id="add-form" class="add-form" novalidate>
+      <input id="title-input" type="text" placeholder="Название книги или статьи" autocomplete="off">
+      <button type="submit">Добавить</button>
+    </form>
+    <p id="form-error" class="form-error" hidden></p>
+
+    <div class="filters" role="group" aria-label="Фильтр">
+      <button type="button" class="filter-btn" data-filter="all">Все</button>
+      <button type="button" class="filter-btn" data-filter="toread">К прочтению</button>
+      <button type="button" class="filter-btn" data-filter="read">Прочитано</button>
+    </div>
+
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="empty" hidden></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

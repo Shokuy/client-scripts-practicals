@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог товаров</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Каталог товаров</h1>
+
+    <section class="controls">
+      <label class="control">
+        <span>Поиск</span>
+        <input id="search" type="search" placeholder="Название товара" autocomplete="off">
+      </label>
+      <label class="control">
+        <span>Категория</span>
+        <select id="category"></select>
+      </label>
+      <label class="control">
+        <span>Сортировка по цене</span>
+        <select id="sort">
+          <option value="none">Без сортировки</option>
+          <option value="asc">По возрастанию</option>
+          <option value="desc">По убыванию</option>
+        </select>
+      </label>
+    </section>
+
+    <p id="count" class="count"></p>
+    <section id="catalog" class="catalog"></section>
+    <p id="empty" class="empty" hidden>Товары не найдены</p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
